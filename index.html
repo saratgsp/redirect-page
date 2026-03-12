@@ -4,49 +4,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecting to ChatGPT | Oceania</title>
+    <title>Redirecting to Orange AI | Oceania</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <div class="container">
         <div class="card">
-            <div class="card-header">
+            <div class="logo-container">
                 <div class="logo-box">
                     <img src="https://image.makewebeasy.net/makeweb/m_480x240/heIKBxdjr/DefaultData/logo__3_.webp?v=202405291424"
-                        alt="Logo" class="logo">
+                        alt="Oceania Logo" class="logo">
                 </div>
             </div>
 
-            <div class="card-body">
-                <h1>AI Redirect Service</h1>
-                <p class="description">
-                    For security reasons, you are being redirected to <span class="highlight">ChatGPT</span>.
-                </p>
+            <h1>Howdy, Oceania<br>Demo</h1>
 
-                <div class="timer">
-                    Redirecting in <span id="countdown" class="highlight">10</span> seconds...
-                </div>
+            <p class="description">For Oceania, only <span class="highlight">ChatGPT</span> is allowed for AI usage.</p>
+            <p class="sub-description">This site is not managed by your organization.</p>
 
-                <a href="https://chatgpt.com" class="btn" id="redirect-btn">Proceed Now</a>
+            <div class="timer-area">
+                Redirecting in <span id="countdown" class="highlight-timer">10</span> seconds...
             </div>
 
-            <div class="card-footer">
-                If you have any concerns, please contact our support team:<br>
-                <a href="mailto:it-support@nforce-lab.co.nz" class="email">it-support@nforce-lab.co.nz</a>
+            <a href="https://orange-ai.nforce-lab.com" class="btn" id="redirect-btn">Proceed to Orange AI Now</a>
+
+            <div class="footer">
+                <p>If you have any concerns, please contact Oceania IT helpdesk:</p>
+                <a href="mailto:it-support@oceaniahealthcare.co.nz" class="email">it-support@oceaniahealthcare.co.nz</a>
             </div>
         </div>
     </div>
 
-
-
     <script>
         let seconds = 10;
         const countdownEl = document.getElementById('countdown');
-        const targetUrl = "https://chatgpt.com";
+        const targetUrl = "https://orange-ai.nforce-lab.com";
 
         const interval = setInterval(() => {
             seconds--;
