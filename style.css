@@ -1,0 +1,129 @@
+:root {
+    --bg-sage: #a3c1ad;
+    --card-white: #ffffff;
+    --card-header: #f7f9fa;
+    --primary-blue: #2d7cb5;
+    --primary-hover: #236391;
+    --text-dark: #313335;
+    --text-gray: #717274;
+    --border-color: #dee1e3;
+    --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-sage);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+}
+
+.card {
+    background-color: var(--card-white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: var(--card-header);
+    border-bottom: 1px solid var(--border-color);
+    padding: 24px;
+    text-align: center;
+}
+
+.logo-box {
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto;
+}
+
+.logo {
+    max-width: 100%;
+    height: auto;
+}
+
+.card-body {
+    padding: 40px 32px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+}
+
+.description {
+    font-size: 16px;
+    color: var(--text-dark);
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.timer {
+    font-size: 15px;
+    color: var(--text-gray);
+    margin-bottom: 32px;
+}
+
+.highlight {
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-blue);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.2s;
+    margin-bottom: 4px;
+}
+
+.btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.card-footer {
+    padding: 24px;
+    background-color: var(--card-header);
+    border-top: 1px solid var(--border-color);
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-gray);
+}
+
+.email {
+    color: var(--primary-blue);
+    text-decoration: none;
+}
+
+.email:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .container {
+        max-width: 100%;
+    }
+}
